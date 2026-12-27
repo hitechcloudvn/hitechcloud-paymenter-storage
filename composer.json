@@ -1,0 +1,42 @@
+{
+    "name": "hitechcloud/paymenter-storage",
+    "description": "Paymenter server extension to resell HiTechCloud Storage & Backup",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.3",
+        "hitechcloud/paymenter-core": "^0.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-paymenter-core"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-reseller-php"
+        },
+        {
+            "type": "path",
+            "url": "vendor-src/hitechcloud-sdk/sdk/php",
+            "options": {
+                "symlink": false,
+                "versions": {
+                    "hitechcloud/sdk": "2.0.0"
+                }
+            }
+        }
+    ],
+    "autoload-dev": {
+        "psr-4": {
+            "Paymenter\\Extensions\\Servers\\HiTechCloudStorage\\": "HiTechCloudStorage/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
