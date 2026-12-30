@@ -8,7 +8,7 @@ Paymenter server extension `HiTechCloudStorage` for reselling HiTechCloud vStora
 
 **Showcase**: [features, flow, components](docs/presentation/SHOWCASE.md) · **Overview deck**: [PowerPoint](docs/presentation/hitechcloud-paymenter-storage-en.pptx), [PDF](docs/presentation/hitechcloud-paymenter-storage-en.pdf)
 
-<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the Paymenter extension does: Order on first payment; HiTechCloud tab; Renewal on paid invoice; Suspension without pretending; Import from artisan; Upgrade and terminate"></p>
+<p align="center"><img src="docs/presentation/images/features-en.png" alt="What the Paymenter extension does: Order on first payment; HiTechCloud tab; Renewal on paid invoice; Import from artisan; Explicit suspension; Upgrade and terminate"></p>
 
 ## How it works
 

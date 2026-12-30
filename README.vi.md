@@ -8,7 +8,7 @@ Server extension Paymenter `HiTechCloudStorage` để bán lại vStorage, Cloud
 
 **Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-paymenter-storage-vi.pptx), [PDF](docs/presentation/hitechcloud-paymenter-storage-vi.pdf)
 
-<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Extension Paymenter làm được gì: Đặt đơn khi trả lần đầu; Tab HiTechCloud; Gia hạn theo hoá đơn; Không giả vờ tạm ngưng; Nhập bằng artisan; Nâng cấp và chấm dứt"></p>
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Extension Paymenter làm được gì: Đặt đơn khi trả lần đầu; Tab HiTechCloud; Gia hạn theo hoá đơn; Nhập bằng artisan; Tạm ngưng minh bạch; Nâng cấp và chấm dứt"></p>
 
 ## Cách hoạt động
 

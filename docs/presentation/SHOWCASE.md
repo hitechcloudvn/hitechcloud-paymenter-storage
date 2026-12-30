@@ -15,11 +15,10 @@ Download: [PowerPoint](hitechcloud-paymenter-storage-en.pptx) · [PDF](hitechclo
 | Storage plans are created by hand and S3 keys sent by email | createServer places the order and pays it from your credit |
 | A failed payment can turn into a second order | A retry after a failed payment only pays the open invoice |
 | Customers ask support for S3 keys and new buckets | Status, due date, domain and IP appear as fields on the service page |
-| The panel says suspended while the service keeps running unnoticed | The note or error states that the service is still running and billed |
 
 ## What the Paymenter extension does
 
-<img src="images/features-en.png" alt="Order on first payment; HiTechCloud tab; Renewal on paid invoice; Suspension without pretending; Import from artisan; Upgrade and terminate">
+<img src="images/features-en.png" alt="Order on first payment; HiTechCloud tab; Renewal on paid invoice; Import from artisan; Explicit suspension; Upgrade and terminate">
 
 ## From paid invoice to usable storage
 

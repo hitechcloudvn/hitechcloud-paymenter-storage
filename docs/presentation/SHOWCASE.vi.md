@@ -15,11 +15,10 @@ Tải về: [PowerPoint](hitechcloud-paymenter-storage-vi.pptx) · [PDF](hitechc
 | Gói lưu trữ tạo bằng tay, khoá S3 gửi khách qua email | createServer tự đặt đơn và trả bằng số dư của bạn |
 | Thanh toán lỗi dễ thành đặt trùng đơn | Chạy lại sau khi thanh toán lỗi chỉ trả hoá đơn còn mở |
 | Khách phải nhờ hỗ trợ cấp khoá S3 và tạo bucket | Trạng thái, hạn, tên miền và IP hiện thành trường ở trang dịch vụ |
-| Bảng báo đã tạm ngưng nhưng dịch vụ vẫn chạy mà không ai biết | Ghi chú hoặc thông báo lỗi nêu rõ dịch vụ vẫn chạy và tính tiền |
 
 ## Extension Paymenter làm được gì
 
-<img src="images/features-vi.png" alt="Đặt đơn khi trả lần đầu; Tab HiTechCloud; Gia hạn theo hoá đơn; Không giả vờ tạm ngưng; Nhập bằng artisan; Nâng cấp và chấm dứt">
+<img src="images/features-vi.png" alt="Đặt đơn khi trả lần đầu; Tab HiTechCloud; Gia hạn theo hoá đơn; Nhập bằng artisan; Tạm ngưng minh bạch; Nâng cấp và chấm dứt">
 
 ## Từ hoá đơn đã trả đến kho lưu trữ dùng được
 
@@ -52,7 +51,7 @@ php artisan hitechcloud:import storage \
   --currency=VND --dry-run
 ```
 
-## Kiểm những điều này trước khi bán
+## Cần kiểm tra trước khi bán
 
 - **Đã thử trong Paymenter 1.6.1 với OTE.** Nhập, đặt đơn, gia hạn, đổi gói và chấm dứt đã chạy trọn luồng. Chưa kiểm trên production
 - **Chu kỳ cố định.** Plan phải dùng 1, 3, 6 tháng hoặc 1 đến 5 năm; chu kỳ khác bị từ chối trước khi đặt đơn
