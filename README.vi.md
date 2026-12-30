@@ -1,8 +1,18 @@
+<p align="center"><img src="docs/presentation/images/banner-vi.png" alt="HiTechCloud Lưu trữ & Sao lưu cho Paymenter: Extension Paymenter bán Lưu trữ & Sao lưu của HiTechCloud: hoá đơn trả xong là đặt dịch vụ"></p>
+
 # HiTechCloud Lưu trữ & Sao lưu cho Paymenter
 
-[English](README.md) · Thuộc bộ [extension đại lý HiTechCloud cho Paymenter](https://github.com/hitechcloudvn/hitechcloud-paymenter-core)
+[English](README.md) · **Tiếng Việt**
 
-Server extension Paymenter **`HiTechCloudStorage`** để bán lại HiTechCloud Lưu trữ & Sao lưu (vStorage, Cloud Object Storage (S3), Enterprise File Storage, HA-NAS, Cloud Backup) của [my.hitechcloud.vn](https://my.hitechcloud.vn) qua User API công khai. Khách đặt mua và thanh toán trên Paymenter của bạn; extension đặt dịch vụ trên tài khoản đại lý HiTechCloud và trả bằng số dư.
+Server extension Paymenter `HiTechCloudStorage` để bán lại vStorage, Cloud Object Storage (S3), Enterprise File Storage, HA-NAS và Cloud Backup của HiTechCloud. Khi khách trả hoá đơn đầu tiên trên Paymenter, extension đặt dịch vụ trên tài khoản [my.hitechcloud.vn](https://my.hitechcloud.vn) của bạn qua User API công khai và trả bằng số dư; hoá đơn gia hạn được trả thì dịch vụ cũng gia hạn. Dựng từ [hitechcloud-paymenter-core](https://github.com/hitechcloudvn/hitechcloud-paymenter-core), đã đóng gói trong zip phát hành.
+
+**Showcase**: [tính năng, luồng xử lý, thành phần](docs/presentation/SHOWCASE.vi.md) · **Bài giới thiệu**: [PowerPoint](docs/presentation/hitechcloud-paymenter-storage-vi.pptx), [PDF](docs/presentation/hitechcloud-paymenter-storage-vi.pdf)
+
+<p align="center"><img src="docs/presentation/images/features-vi.png" alt="Extension Paymenter làm được gì: Đặt đơn khi trả lần đầu; Tab HiTechCloud; Gia hạn theo hoá đơn; Không giả vờ tạm ngưng; Nhập bằng artisan; Nâng cấp và chấm dứt"></p>
+
+## Cách hoạt động
+
+<p align="center"><img src="docs/presentation/images/flow-vi.png" alt="Trả hoá đơn đầu → Đặt đơn và trả tiền → Kho lưu trữ sẵn sàng → Trả hoá đơn gia hạn"></p>
 
 ## Yêu cầu
 
@@ -10,7 +20,7 @@ Paymenter 1.6+, PHP 8.3+, tài khoản my.hitechcloud.vn có token cá nhân (`h
 
 ## Cài đặt
 
-1. Tải `hitechcloud-paymenter-storage-vX.Y.Z.zip` ở [Releases](../../releases), giải nén vào `extensions/Servers/` (được `extensions/Servers/HiTechCloudStorage/`, thư viện kèm trong `lib/`; Guzzle dùng của Paymenter).
+1. Tải `hitechcloud-paymenter-storage-vX.Y.Z.zip` ở [Releases](https://github.com/hitechcloudvn/hitechcloud-paymenter-storage/releases), giải nén vào `extensions/Servers/` (được `extensions/Servers/HiTechCloudStorage/`, thư viện kèm trong `lib/`; Guzzle dùng của Paymenter).
 2. Admin → Servers → New: extension **HiTechCloud Storage & Backup**. Môi trường **OTE sandbox** trước, token, *trả bằng số dư*, *gia hạn khi khách trả tiền*. Lưu; kết nối được kiểm tra.
 3. Nhập sản phẩm: `php artisan hitechcloud:import storage --server=<mã server> --markup=1.2 --rounding=1000 --currency=VND` (thêm `--rate=` nếu tiền tệ không phải VND, `--publish` để hiện ngay, `--dry-run` để xem trước). Hoặc tự tạo sản phẩm và chọn sản phẩm HiTechCloud trong phần cài đặt server.
 
@@ -27,7 +37,7 @@ Paymenter 1.6+, PHP 8.3+, tài khoản my.hitechcloud.vn có token cá nhân (`h
 | `testConfig` | `GET /details` |
 | `php artisan hitechcloud:import` | Sản phẩm của nhóm, giá đã cộng markup, mỗi chu kỳ một gói (1/3/6 tháng, 1–5 năm) |
 
-## Giới hạn (nói thẳng)
+## Giới hạn
 
 - Thao tác User API không có sẽ **báo lỗi rõ ràng**, không giả thành công.
 - Dịch vụ gốc tính tiền vào tài khoản HiTechCloud của bạn từ lúc tạo, không phụ thuộc khách đã trả bạn hay chưa.
@@ -43,3 +53,7 @@ CI chạy bộ kiểm thử vòng đời dùng chung của lõi trên extension 
 ## Giấy phép
 
 MIT
+
+## Tài liệu dự án
+
+[Giấy phép](LICENSE) · [Chính sách bảo mật](SECURITY.md) · [Đóng góp](CONTRIBUTING.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md) · [Hỗ trợ](SUPPORT.md) · [Nhật ký thay đổi](CHANGELOG.vi.md)
